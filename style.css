@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #141414; 
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+    background: #e50914; 
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+
+h1, h2, h3 {
+    color: #e50914;
+}
+
+/* FORM */
+form {
+    background: #1f1f1f;
+    padding: 20px;
+    border-radius: 12px;
+    width: 350px;
+    margin-bottom: 20px;
+    border: 1px solid #e50914;
+}
+
+input {
+    width: 95%;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+    border: 1px solid #e50914;
+    background: #2a2a2a;
+    color: #fff;
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+/* BUTTONS */
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    margin-top: 8px;
+    border-radius: 6px;
+    background: #e50914;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s; 
+}
+
+button:hover {
+    background: #b00610; 
+}
+
+#search-input {
+    width: 300px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #e50914;
+    background: #2a2a2a;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+#movie-list {
+    margin-top: 15px;
+}
+
+/* MOVIE CARDS */
+.movie-item {
+    background: #1f1f1f;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    border-left: 5px solid #e50914;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+    transition: transform 0.2s, box-shadow 0.2s; 
+}
+
+.movie-item:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.7);
+}
+
+.movie-item button {
+    margin-right: 5px;
+    padding: 6px 12px;
+    background: #e50914;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.movie-item button:hover {
+    background: #b00610;
+}
